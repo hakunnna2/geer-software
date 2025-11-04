@@ -1,0 +1,5 @@
+{
+  "name": "GEER Softwares",
+  "description": "A static site for the Génie Énergétique et Énergies Renouvelables (GEER) department, providing a directory of essential software for students. It features a searchable list of software with descriptions and download links.",
+  "requestFramePermissions": []
+}
